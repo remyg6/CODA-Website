@@ -1,0 +1,16 @@
+# Local environment variables and secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# OS & Python artifacts
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.bak
